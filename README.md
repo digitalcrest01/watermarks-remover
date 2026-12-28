@@ -1,3 +1,11 @@
+> **About this fork**
+>
+> This is a fork of [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) by Guillaume Meyer and contributors, under the MIT licence. I haven't changed the code.
+>
+> I keep it for research into how well AI provenance marks survive removal: C2PA metadata, invisible Unicode, and statistical text watermarks such as SynthID-Text. Anyone relying on these marks as a control needs to know how they fail.
+>
+> Use it only on content you own or models you're authorised to test. Removing a mark doesn't remove a duty to disclose AI use.
+
 ```
 _ _ _ ____ ___ ____ ____ _  _ ____ ____ _  _ ____    ____ ____ _  _ ____ _  _ ____ ____
 | | | |__|  |  |___ |__/ |\/| |__| |__/ |_/  [__  __ |__/ |___ |\/| |  | |  | |___ |__/
